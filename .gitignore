@@ -1,0 +1,37 @@
+# Environment & secrets (NEVER commit real keys)
+.env
+*.env
+.env.local
+.env.*.local
+backend/.env
+!*.env.example
+!.env.example
+!backend/.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Runtime databases, sandboxes & generated assets
+backend/*.db
+*.db
+*.sqlite
+*.sqlite3
+backend/sandbox_runs/
+backend/fixtures/generated/
+
+# Node & frontend build artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.vite/
+
+# Logs & OS files
+*.log
+.DS_Store
